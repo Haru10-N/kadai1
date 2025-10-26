@@ -1,0 +1,49 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-image: url("./img/m73158448072_1.jpg"); /* ← 画像パス */
+  background-size: cover; /* 画面いっぱいに拡大縮小 */
+  background-position: center; /* 中央に配置 */
+  background-attachment: fixed; /* スクロールしても固定 */
+  font-family: "Roboto", sans-serif;
+}
+
+h1 {
+  position: absolute;
+  top: 50px; /* 上から20px */
+  left: 50%;
+  transform: translateX(-50%); /* 真ん中にするための補正 */
+  font-size: 2.5rem;
+  background-color: white;
+}
+
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-top: 20px;
+  justify-items: center;
+}
+
+.card {
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 12px;
+  width: 200px;
+  background: white;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.App {
+  text-align: center;
+  padding: 20px;
+}
+
+.Pagination {
+  position: center;
+}
